@@ -1,0 +1,23 @@
+# Eclipse files
+.metadata/
+*.log
+*.tmp
+
+# Build folders
+bin/
+build/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+*.classpath
+*.project
+*.settings/
+
+# Node, Gradle, etc (if any)
+.gradle/
+node_modules/
+
